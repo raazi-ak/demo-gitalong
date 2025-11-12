@@ -1,0 +1,381 @@
+{
+  "username": "chu817",
+  "fetched_at": "2025-11-07T01:42:27.687980",
+  "profile_data": {
+    "profile": {
+      "login": "chu817",
+      "id": 85536959,
+      "name": "Himani",
+      "email": null,
+      "bio": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/85536959?v=4",
+      "public_repos": 12,
+      "followers": 9,
+      "following": 10,
+      "created_at": "2021-06-08 03:12:23+00:00",
+      "updated_at": "2025-10-14 08:41:40+00:00"
+    },
+    "repos": [
+      {
+        "id": 929047922,
+        "name": "Big-Data-Analytics",
+        "full_name": "chu817/Big-Data-Analytics",
+        "description": null,
+        "url": "https://github.com/chu817/Big-Data-Analytics",
+        "clone_url": "https://github.com/chu817/Big-Data-Analytics.git",
+        "language": "Jupyter Notebook",
+        "languages": {
+          "Jupyter Notebook": 830751,
+          "Python": 3312,
+          "Java": 3197
+        },
+        "stars": 1,
+        "forks": 0,
+        "watchers": 1,
+        "open_issues": 0,
+        "default_branch": "main",
+        "created_at": "2025-02-07 17:58:34+00:00",
+        "updated_at": "2025-03-23 22:43:57+00:00",
+        "pushed_at": "2025-02-12 11:13:39+00:00",
+        "private": false,
+        "archived": false
+      },
+      {
+        "id": 520959210,
+        "name": "class-11",
+        "full_name": "chu817/class-11",
+        "description": null,
+        "url": "https://github.com/chu817/class-11",
+        "clone_url": "https://github.com/chu817/class-11.git",
+        "language": "Python",
+        "languages": {
+          "Python": 42577,
+          "Assembly": 210
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "default_branch": "main",
+        "created_at": "2022-08-03 16:42:17+00:00",
+        "updated_at": "2022-08-03 16:45:34+00:00",
+        "pushed_at": "2022-08-03 16:48:31+00:00",
+        "private": false,
+        "archived": false
+      },
+      {
+        "id": 381791234,
+        "name": "github-slideshow",
+        "full_name": "chu817/github-slideshow",
+        "description": "A robot powered training repository :robot:",
+        "url": "https://github.com/chu817/github-slideshow",
+        "clone_url": "https://github.com/chu817/github-slideshow.git",
+        "language": "HTML",
+        "languages": {
+          "HTML": 3039,
+          "Shell": 2193,
+          "Ruby": 151
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 1,
+        "default_branch": "main",
+        "created_at": "2021-06-30 18:02:00+00:00",
+        "updated_at": "2021-06-30 18:02:09+00:00",
+        "pushed_at": "2021-07-01 06:44:17+00:00",
+        "private": false,
+        "archived": false
+      },
+      {
+        "id": 811353414,
+        "name": "Hate-Speech-Detection",
+        "full_name": "chu817/Hate-Speech-Detection",
+        "description": "A Hate Speech Detection Web App that uses a flutter front end and python backend",
+        "url": "https://github.com/chu817/Hate-Speech-Detection",
+        "clone_url": "https://github.com/chu817/Hate-Speech-Detection.git",
+        "language": null,
+        "languages": {},
+        "stars": 1,
+        "forks": 0,
+        "watchers": 1,
+        "open_issues": 0,
+        "default_branch": "main",
+        "created_at": "2024-06-06 12:38:20+00:00",
+        "updated_at": "2025-03-23 22:46:07+00:00",
+        "pushed_at": "2024-06-06 12:44:17+00:00",
+        "private": false,
+        "archived": false
+      },
+      {
+        "id": 791372383,
+        "name": "Market-basket-analysis-using-apriori-algorithm-",
+        "full_name": "chu817/Market-basket-analysis-using-apriori-algorithm-",
+        "description": "R project to do a market basket analysis on a grocery bill dataset",
+        "url": "https://github.com/chu817/Market-basket-analysis-using-apriori-algorithm-",
+        "clone_url": "https://github.com/chu817/Market-basket-analysis-using-apriori-algorithm-.git",
+        "language": "R",
+        "languages": {
+          "R": 4520
+        },
+        "stars": 1,
+        "forks": 0,
+        "watchers": 1,
+        "open_issues": 0,
+        "default_branch": "main",
+        "created_at": "2024-04-24 15:45:59+00:00",
+        "updated_at": "2024-07-10 17:27:56+00:00",
+        "pushed_at": "2024-04-24 15:55:00+00:00",
+        "private": false,
+        "archived": false
+      },
+      {
+        "id": 1068425517,
+        "name": "Opiate-model",
+        "full_name": "chu817/Opiate-model",
+        "description": null,
+        "url": "https://github.com/chu817/Opiate-model",
+        "clone_url": "https://github.com/chu817/Opiate-model.git",
+        "language": "Jupyter Notebook",
+        "languages": {
+          "Jupyter Notebook": 142426,
+          "Dart": 25271,
+          "Python": 13451,
+          "HTML": 1214
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "default_branch": "main",
+        "created_at": "2025-10-02 11:14:57+00:00",
+        "updated_at": "2025-10-02 11:21:57+00:00",
+        "pushed_at": "2025-10-02 11:21:53+00:00",
+        "private": false,
+        "archived": false
+      },
+      {
+        "id": 644802157,
+        "name": "stats",
+        "full_name": "chu817/stats",
+        "description": null,
+        "url": "https://github.com/chu817/stats",
+        "clone_url": "https://github.com/chu817/stats.git",
+        "language": "R",
+        "languages": {
+          "R": 1199
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "default_branch": "main",
+        "created_at": "2023-05-24 09:35:30+00:00",
+        "updated_at": "2023-08-23 10:05:00+00:00",
+        "pushed_at": "2023-11-07 07:48:23+00:00",
+        "private": false,
+        "archived": false
+      },
+      {
+        "id": 469737650,
+        "name": "subversion",
+        "full_name": "chu817/subversion",
+        "description": null,
+        "url": "https://github.com/chu817/subversion",
+        "clone_url": "https://github.com/chu817/subversion.git",
+        "language": "Python",
+        "languages": {
+          "Python": 57675
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "default_branch": "main",
+        "created_at": "2022-03-14 13:07:04+00:00",
+        "updated_at": "2022-08-03 16:29:45+00:00",
+        "pushed_at": "2022-08-03 16:51:08+00:00",
+        "private": false,
+        "archived": false
+      },
+      {
+        "id": 1057364967,
+        "name": "Train-Traffic-Control",
+        "full_name": "chu817/Train-Traffic-Control",
+        "description": null,
+        "url": "https://github.com/chu817/Train-Traffic-Control",
+        "clone_url": "https://github.com/chu817/Train-Traffic-Control.git",
+        "language": "Dart",
+        "languages": {
+          "Dart": 266381,
+          "Python": 87916,
+          "C++": 25183,
+          "CMake": 19746,
+          "Swift": 2172,
+          "C": 1425,
+          "HTML": 1204,
+          "Shell": 741,
+          "Kotlin": 117,
+          "Objective-C": 38
+        },
+        "stars": 1,
+        "forks": 0,
+        "watchers": 1,
+        "open_issues": 0,
+        "default_branch": "main",
+        "created_at": "2025-09-15 16:18:11+00:00",
+        "updated_at": "2025-09-27 13:05:41+00:00",
+        "pushed_at": "2025-09-27 13:05:20+00:00",
+        "private": false,
+        "archived": false
+      },
+      {
+        "id": 722692824,
+        "name": "vit-hostel-thing",
+        "full_name": "chu817/vit-hostel-thing",
+        "description": "VIT hostel site",
+        "url": "https://github.com/chu817/vit-hostel-thing",
+        "clone_url": "https://github.com/chu817/vit-hostel-thing.git",
+        "language": "CSS",
+        "languages": {
+          "CSS": 265102,
+          "PHP": 194144,
+          "Hack": 92180,
+          "JavaScript": 69086,
+          "HTML": 2623
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "default_branch": "main",
+        "created_at": "2023-11-23 18:01:04+00:00",
+        "updated_at": "2024-06-06 12:47:08+00:00",
+        "pushed_at": "2023-11-23 18:09:03+00:00",
+        "private": false,
+        "archived": false
+      },
+      {
+        "id": 1052715096,
+        "name": "Welldoc",
+        "full_name": "chu817/Welldoc",
+        "description": "project for the welldock hackathon",
+        "url": "https://github.com/chu817/Welldoc",
+        "clone_url": "https://github.com/chu817/Welldoc.git",
+        "language": null,
+        "languages": {},
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "default_branch": "main",
+        "created_at": "2025-09-08 12:57:31+00:00",
+        "updated_at": "2025-09-08 12:57:31+00:00",
+        "pushed_at": "2025-09-08 12:57:31+00:00",
+        "private": false,
+        "archived": false
+      },
+      {
+        "id": 1052717947,
+        "name": "WellDoc-Project",
+        "full_name": "chu817/WellDoc-Project",
+        "description": null,
+        "url": "https://github.com/chu817/WellDoc-Project",
+        "clone_url": "https://github.com/chu817/WellDoc-Project.git",
+        "language": "Python",
+        "languages": {
+          "Python": 136263
+        },
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "default_branch": "main",
+        "created_at": "2025-09-08 13:02:31+00:00",
+        "updated_at": "2025-09-09 15:33:02+00:00",
+        "pushed_at": "2025-09-09 15:32:59+00:00",
+        "private": false,
+        "archived": false
+      }
+    ],
+    "readmes": [
+      {
+        "repo": "chu817/Big-Data-Analytics",
+        "content": "# Big-Data-Frameworks\nThis repository is to keep track of the codes I write in my big data frameworks class<br/>\nLab 1:<br/>\nData has to be scrapped from web and have to be converted into CSV file (Minimum 1000 records)<br/>\nData cleaning has to be done with the help of java.<br/>\n"
+      },
+      {
+        "repo": "chu817/class-11",
+        "content": "# class-11\nCodes from grade 11\n"
+      },
+      {
+        "repo": "chu817/github-slideshow",
+        "content": "# Your GitHub Learning Lab Repository for Introducing GitHub\n\nWelcome to **your** repository for your GitHub Learning Lab course. This repository will be used during the different activities that I will be guiding you through. See a word you don't understand? We've included an emoji \ud83d\udcd6 next to some key terms. Click on it to see its definition.\n\nOh! I haven't introduced myself...\n\nI'm the GitHub Learning Lab bot and I'm here to help guide you in your journey to learn and master the various topics covered in this course. I will be using Issue and Pull Request comments to communicate with you. In fact, I already added an issue for you to check out.\n\n![issue tab](https://lab.github.com/public/images/issue_tab.png)\n\nI'll meet you over there, can't wait to get started!\n\nThis course is using the :sparkles: open source project [reveal.js](https://github.com/hakimel/reveal.js/). In some cases we\u2019ve made changes to the history so it would behave during class, so head to the original project repo to learn more about the cool people behind this project.\n"
+      },
+      {
+        "repo": "chu817/Hate-Speech-Detection",
+        "content": "# Respect Radar\r\n\r\nRespect Radar is a hate speech detection application designed to promote respectful communication by identifying and flagging hateful content. The backend is built with Python using Flask, while the frontend is developed with Flutter. This README provides instructions for setting up, running, and contributing to the project.\r\n\r\n## Table of Contents\r\n\r\n- [Features](#features)\r\n- [Architecture](#architecture)\r\n- [Prerequisites](#prerequisites)\r\n\r\n## Features\r\n\r\n- Detects hate speech in text input\r\n- Provides feedback on the nature of detected hate speech\r\n- Simple and intuitive user interface\r\n- Real-time detection and feedback\r\n\r\n## Architecture\r\n\r\n- **Backend**: Python, Flask\r\n- **Frontend**: Flutter\r\n- **Machine Learning**: Pre-trained model for hate speech detection (e.g., using TensorFlow or PyTorch)\r\n\r\n## Prerequisites\r\n\r\n- Python 3.8 or higher\r\n- Flutter 2.0 or higher\r\n- Virtualenv (for Python)\r\n- Android Studio or Xcode (for running Flutter apps on emulators)\r\n"
+      },
+      {
+        "repo": "chu817/Market-basket-analysis-using-apriori-algorithm-",
+        "content": "# Market Basket Analysis with Apriori Algorithm\n\nThis project implements Market Basket Analysis (MBA) using the Apriori algorithm in R. Market Basket Analysis is a data mining technique used to uncover associations between items purchased together in transactions. The goal is to identify patterns in customer purchasing behavior to inform business decisions such as product placement, cross-selling, and targeted marketing strategies.\n\n## Dataset\n\nThe analysis was performed on a transactional dataset containing purchase records from a retail store. Each row represents a transaction, and each column represents an item purchased in that transaction. The dataset was preprocessed to ensure transactional format, with each item represented as a binary indicator (0/1).\n\n## Apriori Algorithm\n\nThe Apriori algorithm is a classic algorithm for frequent item set mining and association rule learning. It works in two phases:\n\n1. **Frequent Itemset Generation**: Apriori scans the dataset to identify itemsets that occur frequently above a specified minimum support threshold. \n2. **Rule Generation**: Using the frequent itemsets generated in the first phase, the algorithm generates association rules that satisfy minimum confidence and support thresholds.\n\n## Implementation\n\nThe project was implemented in R using the `arules` package, which provides efficient data structures and algorithms for MBA. The following steps were followed:\n\n1. **Data Preparation**: The transactional dataset was loaded into R and converted into a suitable format for analysis using the `transactions` class from the `arules` package.\n   \n2. **Parameter Tuning**: Parameters such as minimum support and minimum confidence were tuned based on the characteristics of the dataset and business requirements.\n\n3. **Model Training**: The Apriori algorithm was applied to the dataset to generate frequent itemsets and association rules.\n\n4. **Analysis and Interpretation**: The resulting association rules were analyzed to identify interesting patterns and insights about customer purchasing behavior.\n\n## Results\n\nThe analysis revealed several interesting insights and association rules, including:\n\n- Frequently co-occurring itemsets, indicating common purchase patterns.\n- Strong association rules between certain items, suggesting potential cross-selling opportunities.\n- Rules with high lift values, indicating significant associations between items beyond what would be expected by chance.\n\n## Future Work\n\nFuture work on this project could involve:\n\n- Further refinement of the analysis by incorporating additional data sources or variables.\n- Experimentation with different parameters and algorithms to improve the quality of association rules.\n- Integration of the analysis results into business decision-making processes, such as optimizing product placement or designing targeted marketing campaigns.\n\n## Dependencies\n\n- R (>= 3.0.0)\n- arules\n\n## Usage\n\n1. Install R on your system if not already installed.\n2. Install the `arules` package using the following command in R:\n   ```R\n   install.packages(\"arules\")\n"
+      },
+      {
+        "repo": "chu817/subversion",
+        "content": "# subversion\nHigh school text based rpg game\n"
+      },
+      {
+        "repo": "chu817/vit-hostel-thing",
+        "content": "# Hostel-Management-System\nA system built for hostel room allocation for our College(VIT CHENNAI) as a part of Software engineering course\n"
+      }
+    ],
+    "interests": [
+      "go",
+      "java",
+      "flutter",
+      "machine learning",
+      "android",
+      "open source",
+      "flask",
+      "backend",
+      "tensorflow",
+      "python",
+      "ai",
+      "pytorch",
+      "frontend"
+    ],
+    "analysis": {
+      "total_repos": 12,
+      "languages": {
+        "Jupyter Notebook": 973177,
+        "Python": 341194,
+        "Dart": 291652,
+        "CSS": 265102,
+        "PHP": 194144,
+        "Hack": 92180,
+        "JavaScript": 69086,
+        "C++": 25183,
+        "CMake": 19746,
+        "HTML": 8080
+      },
+      "frameworks": [
+        "flutter"
+      ],
+      "total_stars": 4,
+      "total_forks": 0,
+      "average_stars_per_repo": 0.33,
+      "commit_consistency": 0.0,
+      "commit_rate": 34.0,
+      "active_repos_30d": 0,
+      "active_repos_90d": 4,
+      "avg_days_since_activity": 579.4,
+      "most_active_language": "Jupyter Notebook",
+      "top_languages": [
+        "Jupyter Notebook",
+        "Python",
+        "Dart",
+        "CSS",
+        "PHP"
+      ]
+    }
+  }
+}

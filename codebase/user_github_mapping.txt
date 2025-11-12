@@ -1,0 +1,10 @@
+# GitHub Profile Mapping
+# Format: folder_name=github_profile_url
+# This maps local codebase folder names to their GitHub profile URLs
+
+raazifaisal=https://github.com/raazi-ak/
+shahzil=https://github.com/mohdshahzil/
+diya=https://github.com/diyaravishankar
+sreevallabh=https://github.com/sreevallabh04
+himani=https://github.com/chu817
+

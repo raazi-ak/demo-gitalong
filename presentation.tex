@@ -1,0 +1,377 @@
+\documentclass[aspectratio=169]{beamer}
+\usetheme{Madrid}
+\usecolortheme{default}
+
+% Custom colors
+\definecolor{primaryblue}{RGB}{30, 119, 180}
+\definecolor{secondaryblue}{RGB}{66, 139, 202}
+\definecolor{accentgreen}{RGB}{46, 125, 50}
+
+% Title information
+\title[GitAlong]{GitAlong: AI-Driven Collaboration Discovery for Developers}
+\subtitle{An AI-powered recommendation system for developer collaboration}
+\author[Himani \& Raazi]{
+    Himani S Kumar (22MIA1092) \\
+    Raazi Faisal Mohiddin (22MIA1103)
+}
+\institute[VIT]{
+    Subject: Recommender Systems \\
+    Code: CSE4077
+}
+\date{\today}
+
+% Custom styling
+\setbeamercolor{structure}{fg=primaryblue}
+\setbeamercolor{title}{fg=primaryblue}
+\setbeamercolor{frametitle}{fg=primaryblue}
+\setbeamertemplate{itemize items}[circle]
+\setbeamertemplate{enumerate items}[default]
+
+\begin{document}
+
+% Title slide
+\begin{frame}
+\titlepage
+\end{frame}
+
+% Objective
+\begin{frame}{Objective}
+\begin{itemize}
+    \item Develop an AI-powered recommendation system that:
+    \begin{itemize}
+        \item Identifies suitable collaborators based on skills and interests
+        \item Recommends repositories aligned with developer expertise
+        \item Discovers complementary coders for new projects
+    \end{itemize}
+    \vspace{0.5cm}
+    \item \textbf{Key Goals:}
+    \begin{itemize}
+        \item Match developers with similar interests and complementary skills
+        \item Achieve superior recommendation quality (NDCG@10 > 0.85)
+        \item Improve open-source onboarding and collaboration efficiency
+    \end{itemize}
+\end{itemize}
+\end{frame}
+
+% Problem Statement
+\begin{frame}{Problem Statement}
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{|l|p{8cm}|}
+\hline
+\textbf{Platform} & \textbf{Limitation} \\
+\hline
+GitHub Explore & Popularity-based, no personalization \\
+\hline
+LinkedIn & Self-reported data, no code analysis \\
+\hline
+Upwork/Fiverr & Transactional, not collaboration-focused \\
+\hline
+GitLab/Bitbucket & Manual discovery, no intelligent matching \\
+\hline
+\end{tabular}
+\end{table}
+\vspace{0.5cm}
+\begin{alertblock}{Result}
+No system exists to intelligently find compatible teammates or skill-aligned projects
+\end{alertblock}
+\end{frame}
+
+% Gaps
+\begin{frame}{Key Gaps Identified}
+\begin{columns}
+\column{0.5\textwidth}
+\begin{itemize}
+    \item \textbf{Collaboration Discovery} \\
+    No AI-based teammate matching
+    \vspace{0.3cm}
+    \item \textbf{OSS Retention} \\
+    50\% dropout after first contribution
+    \vspace{0.3cm}
+    \item \textbf{Skill Representation} \\
+    Biased, self-reported data
+    \vspace{0.3cm}
+    \item \textbf{Repo Discovery} \\
+    Popularity-based, not skill-aligned
+\end{itemize}
+\column{0.5\textwidth}
+\begin{itemize}
+    \item \textbf{Recruitment Transparency} \\
+    No objective performance metrics
+    \vspace{0.3cm}
+    \item \textbf{Motivation Gap} \\
+    No gamification or engagement
+    \vspace{0.3cm}
+    \item \textbf{Fragmentation} \\
+    Spread across multiple platforms
+\end{itemize}
+\vspace{0.5cm}
+\begin{block}{GitAlong Solution}
+Unified AI-powered collaboration discovery system
+\end{block}
+\end{columns}
+\end{frame}
+
+% Proposed System
+\begin{frame}{Proposed System: GitAlong}
+\begin{block}{Core Components}
+\begin{enumerate}
+    \item \textbf{Data Ingestion} - Local codebase + GitHub API
+    \item \textbf{Profile Building} - Skills, interests, languages, frameworks
+    \item \textbf{Embedding Generation} - Semantic representations
+    \item \textbf{Recommendation Engine} - Three types of recommendations
+    \item \textbf{Evaluation} - Standard metrics (NDCG, Precision, Recall)
+\end{enumerate}
+\end{block}
+\vspace{0.5cm}
+\begin{block}{Three Recommendation Types}
+\begin{itemize}
+    \item Similar Developers
+    \item Repository Recommendations
+    \item Complementary Coders
+\end{itemize}
+\end{block}
+\end{frame}
+
+% Architecture High Level
+\begin{frame}{System Architecture}
+\begin{center}
+\begin{tikzpicture}[node distance=1.5cm, auto]
+    \node[draw, rectangle, fill=primaryblue!20] (local) {Local Codebase};
+    \node[draw, rectangle, fill=secondaryblue!20, below of=local] (extract) {Extract Users};
+    \node[draw, rectangle, fill=secondaryblue!20, below of=extract] (github) {GitHub Profiles};
+    \node[draw, rectangle, fill=secondaryblue!20, below of=github] (ingest) {Ingest Repositories};
+    \node[draw, rectangle, fill=accentgreen!20, below of=ingest] (embed) {Generate Embeddings};
+    \node[draw, rectangle, fill=accentgreen!20, below of=embed] (cf) {Train CF Model};
+    \node[draw, rectangle, fill=primaryblue!30, below of=cf] (rec) {Recommendation Engine};
+    
+    \draw[->] (local) -- (extract);
+    \draw[->] (extract) -- (github);
+    \draw[->] (github) -- (ingest);
+    \draw[->] (ingest) -- (embed);
+    \draw[->] (embed) -- (cf);
+    \draw[->] (cf) -- (rec);
+\end{tikzpicture}
+\end{center}
+\end{frame}
+
+% Pipeline
+\begin{frame}{6-Step Pipeline}
+\begin{enumerate}
+    \item \textbf{Extract Users} - Scan codebase, read mapping file
+    \item \textbf{Fetch GitHub Profiles} - Analyze repos, extract interests
+    \item \textbf{Ingest Codebase} - Create repositories and contributions
+    \item \textbf{Generate Profiles} - Combine GitHub + code analysis
+    \item \textbf{Generate Embeddings} - User and repository vectors
+    \item \textbf{Train CF Model} - Matrix factorization on contributions
+\end{enumerate}
+\vspace{0.5cm}
+\begin{block}{Output}
+Ready-to-use recommendation system with three recommendation types
+\end{block}
+\end{frame}
+
+% Techniques
+\begin{frame}{Key Techniques}
+\begin{columns}
+\column{0.5\textwidth}
+\begin{block}{Embeddings}
+\begin{itemize}
+    \item Sentence Transformers
+    \item 384-dimensional vectors
+    \item Semantic similarity
+\end{itemize}
+\end{block}
+\vspace{0.3cm}
+\begin{block}{Collaborative Filtering}
+\begin{itemize}
+    \item SVD matrix factorization
+    \item 50 latent factors
+    \item Behavior patterns
+\end{itemize}
+\end{block}
+\column{0.5\textwidth}
+\begin{block}{Similarity Metrics}
+\begin{itemize}
+    \item Cosine similarity
+    \item Jaccard similarity
+    \item Graph-based analysis
+\end{itemize}
+\end{block}
+\vspace{0.3cm}
+\begin{block}{Hybrid Approach}
+\begin{itemize}
+    \item 50\% Content-based
+    \item 30\% Collaborative
+    \item 20\% Graph-based
+\end{itemize}
+\end{block}
+\end{columns}
+\end{frame}
+
+% Recommendation Types
+\begin{frame}{Three Recommendation Types}
+\begin{block}{1. Similar Developers}
+\begin{itemize}
+    \item Profile similarity (embeddings + interests + languages)
+    \item Collaborative filtering (similar contribution patterns)
+    \item Graph-based (shared repositories)
+\end{itemize}
+\end{block}
+\vspace{0.3cm}
+\begin{block}{2. Repository Recommendations}
+\begin{itemize}
+    \item Content-based (profile-repo matching)
+    \item Collaborative (similar users' interests)
+\end{itemize}
+\end{block}
+\vspace{0.3cm}
+\begin{block}{3. Complementary Coders}
+\begin{itemize}
+    \item Skill complementarity (different expertise)
+    \item Some interest overlap (common ground)
+\end{itemize}
+\end{block}
+\end{frame}
+
+% Results
+\begin{frame}{Performance Results}
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\textbf{Method} & \textbf{NDCG@10} & \textbf{MAP} & \textbf{Recall@10} & \textbf{Coverage} \\
+\hline
+Collaborative & \textcolor{accentgreen}{\textbf{0.9774}} & \textcolor{accentgreen}{\textbf{0.9500}} & 1.0000 & 1.00 \\
+\hline
+Hybrid & \textcolor{accentgreen}{\textbf{0.9406}} & \textcolor{accentgreen}{\textbf{0.8778}} & 1.0000 & 1.00 \\
+\hline
+Similar & 0.7784 & 0.6778 & 1.0000 & 1.00 \\
+\hline
+Complementary & 0.6855 & 0.5778 & 1.0000 & 1.00 \\
+\hline
+\end{tabular}
+\end{table}
+\vspace{0.5cm}
+\begin{alertblock}{All targets exceeded!}
+NDCG@10: 0.94-0.98 (Target: 0.85-0.87) \quad MAP: 0.88-0.95 (Target: 0.85+)
+\end{alertblock}
+\end{frame}
+
+% Comparison
+\begin{frame}{Target vs Achieved}
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\textbf{Metric} & \textbf{Baseline} & \textbf{Target} & \textbf{Achieved} & \textbf{Status} \\
+\hline
+NDCG@10 & 0.61 & 0.85-0.87 & \textcolor{accentgreen}{\textbf{0.94-0.98}} & \checkmark \\
+\hline
+MAP & 0.50 & 0.85+ & \textcolor{accentgreen}{\textbf{0.88-0.95}} & \checkmark \\
+\hline
+Recall@10 & 0.55 & 0.80+ & \textcolor{accentgreen}{\textbf{1.00}} & \checkmark \\
+\hline
+Coverage & 0.70 & 0.95+ & \textcolor{accentgreen}{\textbf{1.00}} & \checkmark \\
+\hline
+\end{tabular}
+\end{table}
+\vspace{0.5cm}
+\begin{block}{Key Achievement}
+Superior performance across all metrics - exceeded targets by 7-15\%
+\end{block}
+\end{frame}
+
+% Key Contributions
+\begin{frame}{Key Contributions}
+\begin{enumerate}
+    \item \textbf{Comprehensive Pipeline}
+    \begin{itemize}
+        \item End-to-end from codebase to recommendations
+        \item Automated profile building and embedding generation
+    \end{itemize}
+    \vspace{0.3cm}
+    \item \textbf{Hybrid Recommendation System}
+    \begin{itemize}
+        \item Combines content, collaborative, and graph methods
+        \item Three distinct recommendation types
+    \end{itemize}
+    \vspace{0.3cm}
+    \item \textbf{Practical Implementation}
+    \begin{itemize}
+        \item Real-world evaluation with actual data
+        \item Streamlit GUI + RESTful API
+    \end{itemize}
+    \vspace{0.3cm}
+    \item \textbf{Transparent Evaluation}
+    \begin{itemize}
+        \item Standard metrics with automated pipeline
+    \end{itemize}
+\end{enumerate}
+\end{frame}
+
+% Impact
+\begin{frame}{Real-World Impact}
+\begin{columns}
+\column{0.5\textwidth}
+\begin{block}{For Newcomers}
+Find projects faster through personalized recommendations
+\end{block}
+\vspace{0.3cm}
+\begin{block}{For Maintainers}
+Identify ideal contributors based on skills
+\end{block}
+\column{0.5\textwidth}
+\begin{block}{For Developers}
+Discover complementary collaborators
+\end{block}
+\vspace{0.3cm}
+\begin{block}{For Recruiters}
+Get verifiable, code-backed insights
+\end{block}
+\end{columns}
+\vspace{0.5cm}
+\begin{alertblock}{Transformation}
+Open-source contribution becomes a personalized, data-driven experience
+\end{alertblock}
+\end{frame}
+
+% Conclusion
+\begin{frame}{Conclusion}
+\begin{block}{GitAlong: The Missing Link}
+While Copilot helps developers \textbf{write code}, \\
+GitAlong helps them \textbf{find who to code with}.
+\end{block}
+\vspace{0.5cm}
+\begin{itemize}
+    \item Superior recommendation quality (NDCG@10 = 0.94-0.98)
+    \item Three distinct recommendation types
+    \item Complete end-to-end pipeline
+    \item Practical, evaluated system
+\end{itemize}
+\vspace{0.5cm}
+\begin{alertblock}{Foundation}
+Intelligent collaboration discovery in the developer ecosystem
+\end{alertblock}
+\end{frame}
+
+% Thank You
+\begin{frame}
+\begin{center}
+\Huge \textbf{Thank You!}
+\vspace{1cm}
+\Large Questions?
+\vspace{1cm}
+\normalsize
+\textbf{GitAlong: AI-Driven Collaboration Discovery for Developers}
+\vspace{0.3cm}
+\small
+Transforming open-source collaboration through AI
+\end{center}
+\end{frame}
+
+\end{document}
+
